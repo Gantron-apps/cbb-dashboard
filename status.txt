@@ -1,12 +1,12 @@
 {
- "running": false,
+ "running": true,
  "kind": "update",
- "started": "2026-11-30T16:36:26+00:00",
- "eta": "2026-11-30T16:58:32+00:00",
- "step": 13,
- "steps": 13,
- "stage": "done",
- "finished": "2026-11-30T16:55:17+00:00",
- "ok": false,
- "run": 1796057675
+ "started": "2026-11-30T22:00:02+00:00",
+ "eta": "2026-11-30T22:19:26+00:00",
+ "step": 1,
+ "steps": 14,
+ "stage": "collecting the data",
+ "finished": null,
+ "ok": null,
+ "run": null
 }
