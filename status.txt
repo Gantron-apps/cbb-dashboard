@@ -1,12 +1,12 @@
 {
- "running": false,
- "kind": "update",
- "started": "2026-12-23T15:24:43+00:00",
- "eta": "2026-12-23T15:38:49+00:00",
- "step": 14,
- "steps": 14,
- "stage": "done",
- "finished": "2026-12-23T15:37:11+00:00",
- "ok": true,
- "run": 1798040163
+ "running": true,
+ "kind": "evening lines",
+ "started": "2026-12-23T18:00:02+00:00",
+ "eta": "2026-12-23T18:03:02+00:00",
+ "step": 1,
+ "steps": 8,
+ "stage": "updating the lines",
+ "finished": null,
+ "ok": null,
+ "run": null
 }
