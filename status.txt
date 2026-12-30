@@ -3,9 +3,9 @@
  "kind": "update",
  "started": "2026-12-30T14:26:21+00:00",
  "eta": "2026-12-30T14:43:21+00:00",
- "step": 1,
+ "step": 4,
  "steps": 16,
- "stage": "collecting the data",
+ "stage": "running the model",
  "finished": null,
  "ok": null,
  "run": null
